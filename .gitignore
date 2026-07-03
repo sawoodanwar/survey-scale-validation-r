@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+*.Rproj
+data/*.csv
+data/*.xlsx
+data/*.sav
+data/*.dta
+.DS_Store
